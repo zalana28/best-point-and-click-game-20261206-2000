@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gull Rock — a point-and-click tale</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14100c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; cursor: none; background: #241a12; }
+  #hint { color: #8a7a62; font: 14px Georgia, serif; text-align: center; padding: 8px 0 0; margin: 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="hint">The Last Light of Gull Rock — click to walk, click things to use them. No network, no downloads: everything you see is drawn by this page.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
